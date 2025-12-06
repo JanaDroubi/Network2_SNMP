@@ -1,0 +1,72 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="false" level="WARNING" enabled_by_default="false">
+      <option name="ignoredPackages">
+        <list>
+          <option value="appdirs" />
+          <option value="astroid" />
+          <option value="beautifulsoup4" />
+          <option value="bs4" />
+          <option value="CacheControl" />
+          <option value="certifi" />
+          <option value="chardet" />
+          <option value="click" />
+          <option value="colorama" />
+          <option value="contextlib2" />
+          <option value="distlib" />
+          <option value="distro" />
+          <option value="future" />
+          <option value="html5lib" />
+          <option value="idna" />
+          <option value="ipaddr" />
+          <option value="isort" />
+          <option value="joblib" />
+          <option value="lazy-object-proxy" />
+          <option value="lockfile" />
+          <option value="mccabe" />
+          <option value="msgpack" />
+          <option value="nltk" />
+          <option value="numpy" />
+          <option value="packaging" />
+          <option value="pandas" />
+          <option value="pep517" />
+          <option value="progress" />
+          <option value="pylint" />
+          <option value="pyparsing" />
+          <option value="python-dateutil" />
+          <option value="python-slugify" />
+          <option value="pytoml" />
+          <option value="pytz" />
+          <option value="regex" />
+          <option value="requests" />
+          <option value="retrying" />
+          <option value="scikit-learn" />
+          <option value="scipy" />
+          <option value="six" />
+          <option value="slugify" />
+          <option value="soupsieve" />
+          <option value="text-unidecode" />
+          <option value="threadpoolctl" />
+          <option value="toml" />
+          <option value="torch" />
+          <option value="tqdm" />
+          <option value="typed-ast" />
+          <option value="urllib3" />
+          <option value="webencodings" />
+          <option value="wrapt" />
+          <option value="cycler" />
+          <option value="decorator" />
+          <option value="editdistance" />
+          <option value="imageio" />
+          <option value="kiwisolver" />
+          <option value="networkx" />
+          <option value="Pillow" />
+          <option value="PyWavelets" />
+          <option value="scikit-image" />
+          <option value="tifffile" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>

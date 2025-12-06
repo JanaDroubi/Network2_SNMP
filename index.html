@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SNMP Manager Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Optional: Google Font for modern look -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <div class="container header-content">
+            <h1 class="logo"> SNMP Manager</h1>
+            <nav class="navbar">
+                <a href="index.html" class="nav-item active">Dashboard</a>
+                <a href="system.php" class="nav-item">System Group</a>
+                <a href="tcp_table.php" class="nav-item">TCP Table</a>
+                <a href="tcp_stats.php" class="nav-item ">TCP Stats</a>
+            </nav>
+        </div>
+    </header>
+<main class="container">
+    <section class="card">
+        <h2>👋 Welcome to SNMP Manager </h2>
+        <p>
+            This dashboard allows you to monitor and manage SNMP-enabled devices
+            on your network with ease and clarity.
+        </p>
+        <ul class="feature-list">
+            <li>✔ View and edit System Group information</li>
+            <li>✔ Display TCP Connection Table</li>
+            <li>✔ Monitor TCP Statistics</li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>Quick Navigation </h2>
+        <div class="navigation">
+            <a href="system.php" class="btn">System Group</a>
+            <a href="tcp_table.php" class="btn">TCP Table</a>
+            <a href="tcp_stats.php" class="btn">TCP Stats</a>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Connection Status</h2>
+
+        <div class="status-row">
+            <span class="status-indicator status-active"></span>
+            <p><strong>SNMP Agent:</strong> 127.0.0.1 (Localhost)</p>
+        </div>
+
+        <p><strong>Community Strings:</strong> 
+            <span class="tag">public</span> (Read) | 
+            <span class="tag">private</span> (Write)
+        </p>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>
+            Computer Networks 2 - SNMP and Security Assignment  
+            <br>Fall 2025 | Marah Zaid & Jana Droubi
+        </p>
+    </div>
+</footer>
+
+</body>
+</html>
